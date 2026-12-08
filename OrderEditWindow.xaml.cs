@@ -119,9 +119,15 @@ namespace ToyStore
             }
         }
 
+
         private List<OrderLine> ParseArticle(string text)
         {
-            string[] parts = text.Split(',', StringSplitOptions.TrimEntries);
+            string[] parts = text.Split(new char[] { ',' });
+
+            for (int i = 0; i < parts.Length; i++)
+            {
+                parts[i] = parts[i].Trim();
+            }
 
             if (text.Trim() == "")
             {

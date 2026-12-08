@@ -98,7 +98,7 @@ namespace ToyStore
 
             IEnumerable<Product> result = allProducts;
 
-            string[] words = SearchTextBox.Text.Trim().ToLower().Split(' ', StringSplitOptions.RemoveEmptyEntries);
+            string[] words = SearchTextBox.Text.Trim().ToLower().Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
 
             foreach (string word in words)
             {

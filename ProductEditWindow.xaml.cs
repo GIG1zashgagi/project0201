@@ -128,7 +128,7 @@ namespace ToyStore
 
                 DialogResult = true;
             }
-            catch (SqlException ex)
+            catch (Microsoft.Data.SqlClient.SqlException ex)
             {
                 if (chosenPhotoPath != null)
                 {
