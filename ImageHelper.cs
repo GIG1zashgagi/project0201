@@ -20,7 +20,7 @@ namespace ToyStore
 
         public static string ImagesFolder
         {
-            get { return Path.Combine(AppFolder, "Images"); }
+            get { return Path.Combine(AppFolder, "images"); }
         }
 
         public static BitmapImage LoadImage(string relativePath)
