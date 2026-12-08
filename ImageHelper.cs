@@ -18,9 +18,40 @@ namespace CycleShop
             get { return AppDomain.CurrentDomain.BaseDirectory; }
         }
 
+        private static string imagesFolder;
+
+
         public static string ImagesFolder
         {
-            get { return Path.Combine(AppFolder, "Images"); }
+            get
+            {
+                if (imagesFolder == null)
+                {
+                    imagesFolder = FindImagesFolder();
+                }
+
+                return imagesFolder;
+            }
+        }
+
+        private static string FindImagesFolder()
+        {
+            string folder = AppFolder;
+
+            for (int level = 0; level < 6 && folder != null; level++)
+            {
+                string candidate = Path.Combine(folder, "Images");
+
+                if (Directory.Exists(candidate) && File.Exists(Path.Combine(candidate, "picture.png")))
+                {
+                    return candidate;
+                }
+
+                DirectoryInfo parent = Directory.GetParent(folder);
+                folder = parent == null ? null : parent.FullName;
+            }
+
+            return Path.Combine(AppFolder, "Images");
         }
 
         public static BitmapImage LoadImage(string relativePath)
@@ -29,7 +60,7 @@ namespace CycleShop
 
             if (!string.IsNullOrWhiteSpace(relativePath))
             {
-                fullPath = Path.Combine(AppFolder, relativePath);
+                fullPath = Path.Combine(ImagesFolder, Path.GetFileName(relativePath));
             }
 
             if (fullPath == null || !File.Exists(fullPath))
@@ -93,7 +124,7 @@ namespace CycleShop
                 return;
             }
 
-            string fullPath = Path.Combine(AppFolder, relativePath);
+            string fullPath = Path.Combine(ImagesFolder, Path.GetFileName(relativePath));
 
             if (!File.Exists(fullPath))
             {

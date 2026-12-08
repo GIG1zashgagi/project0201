@@ -4,7 +4,6 @@ using System.Data.SqlClient;
 using System.IO;
 using System.Linq;
 using CycleShop.Models;
-using Microsoft.Data.SqlClient;
 
 namespace CycleShop
 {

@@ -119,12 +119,17 @@ namespace CycleShop
 
         private List<OrderLine> ParseArticle(string text)
         {
-            string[] parts = text.Split(',', StringSplitOptions.TrimEntries);
+            string[] parts = text.Split(new char[] { ',' });
 
             if (text.Trim() == "")
             {
                 ShowWarning("Введите артикул заказа: артикул товара и количество через запятую, например «А112Т4, 2».");
                 return null;
+            }
+
+            for (int i = 0; i < parts.Length; i++)
+            {
+                parts[i] = parts[i].Trim();
             }
 
             if (parts.Length % 2 != 0)
