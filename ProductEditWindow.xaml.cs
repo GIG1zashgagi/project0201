@@ -6,7 +6,6 @@ using System.IO;
 using System.Linq;
 using System.Windows;
 using BuildMart.Models;
-using Microsoft.Data.SqlClient;
 using Microsoft.Win32;
 
 namespace BuildMart

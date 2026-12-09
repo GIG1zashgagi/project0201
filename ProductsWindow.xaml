@@ -93,7 +93,7 @@
                                 </StackPanel>
                             </Border>
 
-\                            <Border Grid.Column="2" BorderBrush="Black" BorderThickness="1" Background="White">
+                            <Border Grid.Column="2" BorderBrush="Black" BorderThickness="1" Background="White">
                                 <StackPanel VerticalAlignment="Center">
                                     <TextBlock Text="Действующая скидка" TextAlignment="Center" TextWrapping="Wrap" FontSize="12"/>
                                     <TextBlock Text="{Binding DiscountText}" TextAlignment="Center" FontSize="22" FontWeight="Bold"/>

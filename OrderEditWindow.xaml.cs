@@ -121,7 +121,7 @@ namespace BuildMart
 
         private List<OrderLine> ParseArticle(string text)
         {
-            string[] parts = text.Split(',', StringSplitOptions.TrimEntries);
+            string[] parts = text.Split(new char[] { ',' });
 
             if (text.Trim() == "")
             {

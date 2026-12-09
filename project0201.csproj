@@ -129,5 +129,21 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\2G3280.jpg" />
+    <Resource Include="Images\3L7RCZ.jpg" />
+    <Resource Include="Images\3XBOTN.jpg" />
+    <Resource Include="Images\BPV4MM.jpg" />
+    <Resource Include="Images\F895RB.jpg" />
+    <Resource Include="Images\icon.ico" />
+    <Resource Include="Images\icon.png" />
+    <Resource Include="Images\JVL42J.jpg" />
+    <Resource Include="Images\logo.png" />
+    <Resource Include="Images\MIO8YV.jpg" />
+    <Resource Include="Images\picture.png" />
+    <Resource Include="Images\PMEZMH.jpg" />
+    <Resource Include="Images\S72AM3.jpg" />
+    <Resource Include="Images\UER2QD.jpg" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
