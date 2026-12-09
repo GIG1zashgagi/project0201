@@ -4,14 +4,13 @@ using System.Data.SqlClient;
 using System.IO;
 using System.Linq;
 using BuildMart.Models;
-using Microsoft.Data.SqlClient;
 
 namespace BuildMart
 {
     public static class DataAccess
     {
         private const string ConnectionString =
-            @"Server=.\SQLEXPRESS;Database=BuildMart;Integrated Security=True;TrustServerCertificate=True;";
+            @"Server=(localdb)\MSSQLLocalDB;Database=BuildMart;Integrated Security=True;TrustServerCertificate=True;";
 
         private static SqlConnection OpenConnection()
         {
