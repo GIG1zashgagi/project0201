@@ -1,0 +1,23 @@
+﻿<Window x:Class="BuildMart.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="BuildMart — Вход" Height="480" Width="420"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <Grid Margin="30">
+        <StackPanel VerticalAlignment="Center">
+            <Image x:Name="LogoImage" Height="90" Margin="0,0,0,16"/>
+            <TextBlock Text="Вход в систему" FontSize="22" FontWeight="Bold"
+                       Foreground="{StaticResource AccentColor}" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+            <TextBlock Text="Логин"/>
+            <TextBox x:Name="LoginTextBox"/>
+
+            <TextBlock Text="Пароль"/>
+            <PasswordBox x:Name="PasswordBox" Padding="4" Margin="0,2,0,16"/>
+
+            <Button x:Name="LoginButton" Content="Войти" Style="{StaticResource AccentButton}"
+                    IsDefault="True" Click="LoginButton_Click"/>
+            <Button x:Name="GuestButton" Content="Войти как гость" Click="GuestButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
