@@ -43,16 +43,7 @@
 ## Структура решения
 
 ```
-.
-├── README.md
-├── db/
-│   └── schema.sql              скрипт создания базы данных и загрузки данных
-├── images/                     логотип, иконка, picture.png, фото товаров
-├── docs/
-│   ├── ER_diagram.pdf          ER-диаграмма
-│   ├── CycleShop_3NF.xlsx   данные в 3НФ и журнал очистки
-│   ├── flowchart.pdf           блок-схема алгоритма (ГОСТ 19.701-90)
-│   └── screenshots.docx        скриншоты работы системы
+├── images/                     логотип, иконка, picture.png, фото товаровы
 ├── CycleShop.sln
 └── CycleShop/
     ├── CycleShop.csproj
@@ -73,7 +64,7 @@
 
 ## Запуск
 1. Выполнить `db/schema.sql` в SQL Server Management Studio (создаётся база `CycleShop`).
-2. В `CycleShop/DataAccess.cs` указать имя своего сервера в `ConnectionString` (узнать: `SELECT @@SERVERNAME;`).
+2. В `CycleShop/DataAccess.cs` указать имя своего сервера `(localdb)\MSSQLLocalDB`).
 3. Установить пакет NuGet `Microsoft.Data.SqlClient`, открыть решение в Visual Studio 2022 и запустить (F5).
 
 ## Учётные записи для проверки
